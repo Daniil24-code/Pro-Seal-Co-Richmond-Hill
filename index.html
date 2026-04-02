@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Pro Seal Co — Richmond Hill Driveway Sealcoating</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Raleway:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+<style>
+:root{--green:#1d3a22;--green2:#2d5233;--green3:#3d6e44;--sage:#7a9e7f;--cream:#f5f0e3;--warm:#ede6d0;--gold:#c8960f;--gold2:#dba912;--ink:#1a1a14;--muted:#7a7060;--border:#d8cdb8;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--cream);color:var(--ink);font-family:'Raleway',sans-serif;overflow-x:hidden;}
+
+/* TEXTURE LAYER */
+body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='4' height='4' fill='%23f5f0e3'/%3E%3Cpath d='M0 0h1v1H0z' fill='%23e8e0cb' opacity='0.5'/%3E%3Cpath d='M2 2h1v1H2z' fill='%23e8e0cb' opacity='0.5'/%3E%3C/svg%3E");
+opacity:0.8;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(245,240,227,0.95);backdrop-filter:blur(12px);border-bottom:2px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 48px;height:68px;}
+.nav-emblem{display:flex;align-items:center;gap:14px;}
+/* Badge logo */
+.badge-logo{width:44px;height:44px;position:relative;}
+.badge-logo svg{width:44px;height:44px;}
+.nav-text-logo{display:flex;flex-direction:column;}
+.ntl-main{font-family:'DM Serif Display',serif;font-size:1.1rem;color:var(--green);letter-spacing:0.5px;}
+.ntl-sub{font-family:'Roboto Mono',monospace;font-size:0.45rem;letter-spacing:3px;text-transform:uppercase;color:var(--muted);}
+.nav-links{display:flex;gap:28px;}
+.nav-links a{font-size:0.72rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .2s;}
+.nav-links a:hover{color:var(--green);}
+.nav-cta{background:var(--green);color:var(--cream);font-family:'Roboto Mono',monospace;font-size:0.58rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:11px 22px;text-decoration:none;border-radius:3px;transition:background .2s;}
+.nav-cta:hover{background:var(--green2);}
+
+/* HERO */
+.hero{position:relative;z-index:1;min-height:100vh;padding-top:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-left:48px;padding-right:48px;overflow:hidden;}
+/* Decorative rings */
+.hero-ring{position:absolute;border-radius:50%;border:1px solid var(--border);pointer-events:none;}
+.ring1{width:700px;height:700px;top:50%;left:50%;transform:translate(-50%,-50%);}
+.ring2{width:900px;height:900px;top:50%;left:50%;transform:translate(-50%,-50%);border-style:dashed;border-color:rgba(200,150,15,0.15);}
+.ring3{width:500px;height:500px;top:50%;left:50%;transform:translate(-50%,-50%);border-color:rgba(29,58,34,0.08);}
+/* Center badge */
+.hero-badge-wrap{margin-bottom:40px;animation:popIn .7s cubic-bezier(0.34,1.56,0.64,1) forwards;opacity:0;}
+@keyframes popIn{from{opacity:0;transform:scale(0.7);}to{opacity:1;transform:scale(1);}}
+.hero-badge{width:180px;height:180px;margin:0 auto;}
+.hero-eyebrow{font-family:'Roboto Mono',monospace;font-size:0.6rem;letter-spacing:4px;text-transform:uppercase;color:var(--muted);margin-bottom:20px;animation:fadeUp .6s ease forwards .4s;opacity:0;}
+.hero-h1{font-family:'DM Serif Display',serif;font-size:clamp(3rem,8vw,7rem);font-weight:400;line-height:1.05;color:var(--green);margin-bottom:16px;animation:fadeUp .7s ease forwards .6s;opacity:0;}
+.hero-h1 em{font-style:italic;color:var(--gold);}
+.hero-tag{font-family:'DM Serif Display',serif;font-style:italic;font-size:1.2rem;color:var(--muted);margin-bottom:40px;animation:fadeUp .7s ease forwards .8s;opacity:0;}
+.hero-divider{display:flex;align-items:center;gap:16px;justify-content:center;margin-bottom:40px;animation:fadeUp .7s ease forwards 1s;opacity:0;}
+.hd-line{width:60px;height:1px;background:var(--border);}
+.hd-leaf{color:var(--sage);font-size:0.8rem;}
+.hero-p{font-size:0.92rem;color:var(--muted);line-height:1.9;max-width:520px;margin:0 auto 48px;font-weight:400;animation:fadeUp .7s ease forwards 1.1s;opacity:0;}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;animation:fadeUp .7s ease forwards 1.2s;opacity:0;}
+.btn-green{background:var(--green);color:var(--cream);font-family:'Roboto Mono',monospace;font-size:0.62rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:16px 32px;border-radius:3px;text-decoration:none;transition:background .2s,box-shadow .2s;}
+.btn-green:hover{background:var(--green2);box-shadow:0 6px 20px rgba(29,58,34,0.2);}
+.btn-outline-green{border:2px solid var(--border);color:var(--green);font-family:'Roboto Mono',monospace;font-size:0.62rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:16px 32px;border-radius:3px;text-decoration:none;transition:all .2s;}
+.btn-outline-green:hover{border-color:var(--green);background:rgba(29,58,34,0.04);}
+
+/* STAMP MARQUEE */
+.stamp-belt{position:relative;z-index:1;background:var(--green);padding:14px 0;overflow:hidden;}
+.sb-inner{display:inline-flex;animation:marquee 22s linear infinite;white-space:nowrap;}
+.sb-inner span{font-family:'Roboto Mono',monospace;font-size:0.58rem;letter-spacing:4px;text-transform:uppercase;color:rgba(245,240,227,0.4);padding:0 36px;}
+.sb-inner .leaf{color:var(--gold2);font-size:0.8rem;}
+@keyframes marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* STATS */
+.stats-band{position:relative;z-index:1;background:var(--warm);border-bottom:2px solid var(--border);display:grid;grid-template-columns:repeat(4,1fr);}
+.sc{padding:40px 24px;text-align:center;border-right:1px solid var(--border);}
+.sc:last-child{border:none;}
+.sc-n{font-family:'DM Serif Display',serif;font-size:2.8rem;color:var(--green);line-height:1;}
+.sc-n em{font-style:normal;color:var(--gold);}
+.sc-l{font-family:'Roboto Mono',monospace;font-size:0.55rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-top:8px;}
+
+/* SECTIONS */
+section{position:relative;z-index:1;padding:100px 48px;}
+.s-stamp{display:inline-flex;align-items:center;gap:10px;font-family:'Roboto Mono',monospace;font-size:0.55rem;letter-spacing:4px;text-transform:uppercase;color:var(--sage);margin-bottom:16px;border:1px solid var(--border);padding:6px 14px;border-radius:2px;}
+h2{font-family:'DM Serif Display',serif;font-size:clamp(2rem,5vw,4rem);font-weight:400;line-height:1.1;color:var(--green);margin-bottom:16px;}
+h2 em{font-style:italic;color:var(--gold);}
+.lead{font-size:0.88rem;color:var(--muted);line-height:1.9;max-width:480px;margin-bottom:64px;font-weight:400;}
+
+/* PROCESS */
+.proc-section{background:var(--green);}
+.proc-section h2{color:var(--cream);}
+.proc-section .s-stamp{color:rgba(245,240,227,0.4);border-color:rgba(245,240,227,0.1);}
+.proc-section .lead{color:rgba(245,240,227,0.45);}
+.proc-cards{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;}
+.pcard{background:rgba(255,255,255,0.04);padding:36px 20px;border-top:2px solid rgba(255,255,255,0.05);position:relative;transition:background .3s,border-color .3s;}
+.pcard:hover{background:rgba(200,150,15,0.08);border-color:var(--gold2);}
+.pcard-num{font-family:'DM Serif Display',serif;font-size:3.5rem;color:rgba(255,255,255,0.06);line-height:1;margin-bottom:12px;}
+.pcard-title{font-family:'Raleway',sans-serif;font-size:0.85rem;font-weight:700;color:rgba(245,240,227,0.9);margin-bottom:8px;letter-spacing:0.3px;}
+.pcard-desc{font-size:0.75rem;color:rgba(245,240,227,0.35);line-height:1.7;}
+.pcard-time{margin-top:16px;font-family:'Roboto Mono',monospace;font-size:0.55rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold2);}
+.proc-footer{background:var(--gold);padding:28px 40px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;}
+.pf-v{font-family:'DM Serif Display',serif;font-size:1.8rem;color:var(--green);line-height:1;}
+.pf-l{font-family:'Roboto Mono',monospace;font-size:0.52rem;letter-spacing:2px;text-transform:uppercase;color:rgba(29,58,34,0.55);margin-top:4px;}
+.btn-dark{background:var(--green);color:var(--cream);font-family:'Roboto Mono',monospace;font-size:0.6rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:14px 28px;border-radius:3px;text-decoration:none;transition:background .2s;}
+.btn-dark:hover{background:var(--green2);}
+
+/* PRICING */
+.pricing-section{background:var(--warm);}
+.price-row{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+.pc{background:var(--cream);border:2px solid var(--border);padding:44px 36px;border-radius:4px;position:relative;transition:border-color .3s,box-shadow .3s;}
+.pc:hover{border-color:var(--sage);box-shadow:0 8px 32px rgba(29,58,34,0.06);}
+.pc.feat{background:var(--green);border-color:var(--green);}
+.pc.feat h3,.pc.feat .pc-p,.pc.feat .pc-sub,.pc.feat .pc-d,.pc.feat .pcl li{color:rgba(245,240,227,0.6);}
+.pc.feat h3{color:var(--cream);}
+.pc.feat .pc-p{color:var(--gold2);}
+.pc.feat .pcl li{border-bottom-color:rgba(255,255,255,0.08);}
+.pc.feat .pcl li::before{color:var(--gold2);}
+.pc-badge{position:absolute;top:-1px;right:24px;background:var(--gold);color:var(--green);font-family:'Roboto Mono',monospace;font-size:0.5rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:5px 12px;border-radius:0 0 3px 3px;}
+.pc h3{font-family:'DM Serif Display',serif;font-size:1.6rem;color:var(--green);margin-bottom:8px;}
+.pc-p{font-family:'DM Serif Display',serif;font-style:italic;font-size:2rem;color:var(--green);margin:16px 0 4px;}
+.pc-sub{font-family:'Roboto Mono',monospace;font-size:0.52rem;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:16px;}
+.pc-d{font-size:0.82rem;color:var(--muted);line-height:1.75;margin-bottom:20px;}
+.pcl{list-style:none;margin-bottom:28px;}
+.pcl li{font-size:0.8rem;color:var(--muted);padding:7px 0;border-bottom:1px solid var(--border);display:flex;gap:8px;}
+.pcl li::before{content:'✓';color:var(--sage);font-weight:700;}
+.pc-btn{display:block;text-align:center;padding:14px;border-radius:3px;font-family:'Roboto Mono',monospace;font-size:0.6rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;text-decoration:none;transition:all .2s;}
+.pc-btn-fill{background:var(--green);color:var(--cream);}
+.pc-btn-fill:hover{background:var(--green2);}
+.pc-btn-line{border:2px solid var(--border);color:var(--green);}
+.pc-btn-line:hover{border-color:var(--green);}
+
+.contact-box{margin-top:40px;background:var(--green);padding:52px 48px;border-radius:4px;display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center;}
+.cb-h{font-family:'DM Serif Display',serif;font-size:2rem;font-style:italic;color:var(--cream);margin-bottom:10px;}
+.cb-p{font-size:0.82rem;color:rgba(245,240,227,0.4);line-height:1.8;}
+.cb-links{display:flex;flex-direction:column;gap:10px;}
+.cb-link{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);padding:14px 20px;border-radius:3px;text-decoration:none;transition:background .2s,border-color .2s;white-space:nowrap;}
+.cb-link:hover{background:rgba(200,150,15,0.12);border-color:rgba(200,150,15,0.3);}
+.cb-t{font-family:'Roboto Mono',monospace;font-size:0.62rem;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--cream);}
+.cb-s{font-size:0.68rem;color:rgba(245,240,227,0.3);margin-top:1px;}
+
+/* REVIEWS */
+.rev-section{background:var(--cream);}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.rcard{background:var(--warm);border:1px solid var(--border);padding:28px;border-radius:4px;transition:border-color .25s,transform .3s;}
+.rcard:hover{border-color:var(--sage);transform:translateY(-2px);}
+.rcard.featured{background:var(--green);border-color:var(--green);grid-column:span 2;}
+.rcard.featured .rv-text{color:rgba(245,240,227,0.65);}
+.rcard.featured .rv-name{color:var(--cream);}
+.rcard.featured .rv-loc,.rcard.featured .rv-foot{border-top-color:rgba(255,255,255,0.08);color:rgba(245,240,227,0.3);}
+.rv-stars{display:flex;gap:2px;margin-bottom:14px;}
+.rvs{color:var(--gold);font-size:0.85rem;}
+.rv-text{font-size:0.85rem;color:var(--muted);line-height:1.8;margin-bottom:18px;font-style:italic;}
+.rv-foot{display:flex;align-items:center;gap:10px;padding-top:14px;border-top:1px solid var(--border);}
+.rv-av{width:32px;height:32px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:700;color:var(--cream);flex-shrink:0;}
+.rcard.featured .rv-av{background:var(--gold);color:var(--green);}
+.rv-name{font-size:0.8rem;font-weight:700;color:var(--ink);}
+.rv-loc{font-family:'Roboto Mono',monospace;font-size:0.52rem;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-top:2px;}
+
+/* FOOTER */
+footer{position:relative;z-index:1;background:var(--green);padding:64px 48px 40px;}
+.ft{display:grid;grid-template-columns:2fr 1fr 1fr;gap:60px;margin-bottom:48px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,0.08);}
+.f-badge{width:60px;height:60px;margin-bottom:14px;}
+.f-badge svg{width:60px;height:60px;}
+.f-nm{font-family:'DM Serif Display',serif;font-size:1.4rem;color:var(--cream);margin-bottom:4px;}
+.f-sub{font-family:'Roboto Mono',monospace;font-size:0.45rem;letter-spacing:3px;text-transform:uppercase;color:rgba(245,240,227,0.25);margin-bottom:14px;}
+.f-desc{font-size:0.78rem;color:rgba(245,240,227,0.3);line-height:1.8;}
+.f-col h4{font-family:'Roboto Mono',monospace;font-size:0.5rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold2);margin-bottom:14px;}
+.f-col a,.f-col p{display:block;font-size:0.78rem;color:rgba(245,240,227,0.3);text-decoration:none;margin-bottom:8px;transition:color .2s;}
+.f-col a:hover{color:var(--cream);}
+.fb{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+.fb p{font-family:'Roboto Mono',monospace;font-size:0.48rem;letter-spacing:2px;text-transform:uppercase;color:rgba(245,240,227,0.12);}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:none;}}
+
+@media(max-width:768px){
+  nav{padding:0 20px;}.nav-links{display:none;}
+  .hero{padding-left:20px;padding-right:20px;}
+  section{padding:64px 20px;}
+  .proc-cards,.stats-band,.price-row,.rev-grid,.ft{grid-template-columns:1fr;}
+  .rcard.featured{grid-column:auto;}
+  .contact-box{grid-template-columns:1fr;padding:32px 24px;}
+}
+</style>
+</head>
+<body>
+
+<!-- Badge SVG definition used in multiple places -->
+<svg style="display:none">
+  <defs>
+    <symbol id="badge-icon" viewBox="0 0 100 100">
+      <!-- Outer ring -->
+      <circle cx="50" cy="50" r="48" fill="none" stroke="#1d3a22" stroke-width="2.5"/>
+      <!-- Inner ring -->
+      <circle cx="50" cy="50" r="40" fill="none" stroke="#c8960f" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <!-- Top arc text area -->
+      <path id="topArc" d="M 14,50 A 36,36 0 0,1 86,50" fill="none"/>
+      <path id="botArc" d="M 20,55 A 32,32 0 0,0 80,55" fill="none"/>
+      <!-- Squeegee icon center -->
+      <rect x="36" y="38" width="28" height="5" rx="1.5" fill="#1d3a22"/>
+      <rect x="47" y="26" width="6" height="15" rx="2" fill="#1d3a22"/>
+      <rect x="36" y="43" width="28" height="16" rx="2" fill="#2d5233"/>
+      <!-- Road line dashes on sealer -->
+      <rect x="42" y="48" width="5" height="3" rx="0.5" fill="#c8960f" opacity="0.7"/>
+      <rect x="52" y="48" width="5" height="3" rx="0.5" fill="#c8960f" opacity="0.7"/>
+      <!-- Stars/ornaments -->
+      <text x="50" y="25" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#c8960f">★ ★ ★</text>
+      <!-- Bottom text -->
+      <text x="50" y="78" text-anchor="middle" font-family="sans-serif" font-size="5.5" fill="#1d3a22" font-weight="bold" letter-spacing="2">RICHMOND HILL</text>
+    </symbol>
+  </defs>
+</svg>
+
+<nav>
+  <div class="nav-emblem">
+    <div class="badge-logo">
+      <svg viewBox="0 0 100 100"><use href="#badge-icon"/></svg>
+    </div>
+    <div class="nav-text-logo">
+      <div class="ntl-main">Pro Seal Co</div>
+      <div class="ntl-sub">Driveway Sealcoating</div>
+    </div>
+  </div>
+  <div class="nav-links">
+    <a href="#process">Process</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#reviews">Reviews</a>
+  </div>
+  <a href="tel:+16479972402" class="nav-cta">Free Audit</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-ring ring1"></div>
+  <div class="hero-ring ring2"></div>
+  <div class="hero-ring ring3"></div>
+  
+  <div class="hero-badge-wrap">
+    <div class="hero-badge">
+      <svg viewBox="0 0 100 100"><use href="#badge-icon"/></svg>
+    </div>
+  </div>
+  
+  <div class="hero-eyebrow">Richmond Hill, Ontario · Est. 2025</div>
+  <h1 class="hero-h1">Premium Driveway<br><em>Sealcoating.</em></h1>
+  <div class="hero-tag">Premium Coating Done Well.</div>
+  <div class="hero-divider"><div class="hd-line"></div><div class="hd-leaf">✦</div><div class="hd-line"></div></div>
+  <p class="hero-p">Professional sealcoating completed in 1–2 hours. Cleaned, crack-filled, and sealed with premium-grade asphalt sealer. Serving Richmond Hill homeowners who want it done right.</p>
+  <div class="hero-btns">
+    <a href="tel:+16479972402" class="btn-green">📞 Call for a Free Quote</a>
+    <a href="#process" class="btn-outline-green">See the Process</a>
+  </div>
+</div>
+
+<div class="stamp-belt">
+  <div class="sb-inner">
+    <span>Pro Seal Co</span><span class="leaf">✦</span><span>Richmond Hill, ON</span><span class="leaf">✦</span><span>Premium Sealcoating</span><span class="leaf">✦</span><span>Free Audit</span><span class="leaf">✦</span><span>1–2 Hour Jobs</span><span class="leaf">✦</span><span>Done Right Every Time</span><span class="leaf">✦</span>
+    <span>Pro Seal Co</span><span class="leaf">✦</span><span>Richmond Hill, ON</span><span class="leaf">✦</span><span>Premium Sealcoating</span><span class="leaf">✦</span><span>Free Audit</span><span class="leaf">✦</span><span>1–2 Hour Jobs</span><span class="leaf">✦</span><span>Done Right Every Time</span><span class="leaf">✦</span>
+  </div>
+</div>
+
+<div class="stats-band">
+  <div class="sc reveal"><div class="sc-n">1<em>–2</em></div><div class="sc-l">Hours per job</div></div>
+  <div class="sc reveal"><div class="sc-n">5<em>★</em></div><div class="sc-l">Rated service</div></div>
+  <div class="sc reveal"><div class="sc-n"><em>Free</em></div><div class="sc-l">Audit & quote</div></div>
+  <div class="sc reveal"><div class="sc-n">24<em>h</em></div><div class="sc-l">Ready to drive</div></div>
+</div>
+
+<section class="proc-section" id="process">
+  <div class="s-stamp reveal">✦ The Process</div>
+  <h2 class="reveal">Five steps.<br><em>One morning.</em></h2>
+  <p class="lead reveal">Every job follows the same proven system — no shortcuts, clean edges guaranteed, done in 1–2 hours from start to finish.</p>
+  <div class="proc-cards">
+    <div class="pcard reveal"><div class="pcard-num">01</div><div class="pcard-title">Clear the Surface</div><div class="pcard-desc">Commercial air blower removes all debris. Every edge swept clean before any product touches the surface.</div><div class="pcard-time">~15 min</div></div>
+    <div class="pcard reveal"><div class="pcard-num">02</div><div class="pcard-title">Fill Every Crack</div><div class="pcard-desc">Pro-grade filler worked into every gap and split. What makes a seal last — not just look fresh on day one.</div><div class="pcard-time">~10 min</div></div>
+    <div class="pcard reveal"><div class="pcard-num">03</div><div class="pcard-title">Tape Off Edges</div><div class="pcard-desc">Interlock, grass, and threshold masked. Clean, sharp lines. No overspray on your stonework — ever.</div><div class="pcard-time">~10 min</div></div>
+    <div class="pcard reveal"><div class="pcard-num">04</div><div class="pcard-title">Apply Sealcoat</div><div class="pcard-desc">Premium asphalt sealer applied section by section. That deep-black, uniform finish that transforms the property.</div><div class="pcard-time">~25 min</div></div>
+    <div class="pcard reveal"><div class="pcard-num">05</div><div class="pcard-title">Block Off & Cure</div><div class="pcard-desc">Driveway coned off. Full dry-time briefing. Ready to drive on by next morning — every single time.</div><div class="pcard-time">Overnight</div></div>
+  </div>
+  <div class="proc-footer reveal">
+    <div><div class="pf-v">1–2 Hours</div><div class="pf-l">Total on-site time</div></div>
+    <div><div class="pf-v">Next Morning</div><div class="pf-l">Ready to use</div></div>
+    <div><div class="pf-v">Richmond Hill</div><div class="pf-l">Service area</div></div>
+    <a href="tel:+16479972402" class="btn-dark">Book Your Spot →</a>
+  </div>
+</section>
+
+<section class="pricing-section" id="pricing">
+  <div class="s-stamp reveal">✦ Pricing</div>
+  <h2 class="reveal">Honest pricing.<br><em>Same-day quote.</em></h2>
+  <p class="lead reveal">We come to you, assess your driveway, and give you a fair number on the spot — no obligation, no pressure.</p>
+  <div class="price-row">
+    <div class="pc reveal">
+      <h3>Driveway Sealcoating</h3>
+      <div class="pc-p">Call for Price</div>
+      <div class="pc-sub">Based on driveway size</div>
+      <p class="pc-d">One fair quote, assessed on-site. Everything included, no hidden extras.</p>
+      <ul class="pcl">
+        <li>Full surface clean & blow-out</li>
+        <li>Professional crack filling</li>
+        <li>Edge taping — interlock safe</li>
+        <li>Premium asphalt sealcoat</li>
+        <li>Driveway blocked on exit</li>
+        <li>Free audit, zero pressure</li>
+      </ul>
+      <a href="tel:+16479972402" class="pc-btn pc-btn-line">📞 +1 (647) 997-2402</a>
+    </div>
+    <div class="pc feat reveal">
+      <div class="pc-badge">Recommended</div>
+      <h3>Premium Package</h3>
+      <div class="pc-p">Call for Price</div>
+      <div class="pc-sub">Priority + top-grade formula</div>
+      <p class="pc-d">Our finest application — premium-grade sealer, priority scheduling, and a full post-job walkthrough.</p>
+      <ul class="pcl">
+        <li>All standard inclusions</li>
+        <li>Premium-grade sealer formula</li>
+        <li>Priority scheduling slot</li>
+        <li>Extended crack-fill attention</li>
+        <li>Post-job walkthrough</li>
+        <li>Satisfaction guarantee</li>
+      </ul>
+      <a href="tel:+16479972402" class="pc-btn pc-btn-fill">📞 +1 (647) 997-2402</a>
+    </div>
+  </div>
+  <div class="contact-box reveal">
+    <div>
+      <div class="cb-h">Book a free audit today.</div>
+      <p class="cb-p">We come by, look at your driveway, and give you an exact price in 10 minutes. Zero commitment required. Mon–Sat, 8am–7pm.</p>
+    </div>
+    <div class="cb-links">
+      <a href="tel:+16479972402" class="cb-link"><span>📞</span><div><div class="cb-t">+1 (647) 997-2402</div><div class="cb-s">Call us · Mon–Sat 8am–7pm</div></div></a>
+      <a href="sms:+16479972402" class="cb-link"><span>💬</span><div><div class="cb-t">Text for Fastest Reply</div><div class="cb-s">Respond within minutes</div></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="rev-section" id="reviews">
+  <div class="s-stamp reveal">✦ Reviews</div>
+  <h2 class="reveal">What neighbours<br><em>are saying.</em></h2>
+  <div class="rev-grid">
+    <div class="rcard featured reveal">
+      <div class="rv-stars">★★★★★</div>
+      <p class="rv-text">"I have had driveways sealed before by other companies and none of them came close to this standard. They filled every single crack, taped the interlock perfectly, and the finish is deep black and even all the way across. Done in under two hours. Remarkable."</p>
+      <div class="rv-foot"><div class="rv-av">MK</div><div><div class="rv-name">Michael K.</div><div class="rv-loc">Richmond Hill · Aug 2025</div></div></div>
+    </div>
+    <div class="rcard reveal">
+      <div class="rv-stars">★★★★★</div>
+      <p class="rv-text">"Called morning, quoted same afternoon, done next day. The whole process was painless and the result is stunning."</p>
+      <div class="rv-foot"><div class="rv-av">SR</div><div><div class="rv-name">Sandra R.</div><div class="rv-loc">Richmond Hill · Sep 2025</div></div></div>
+    </div>
+    <div class="rcard reveal">
+      <div class="rv-stars">★★★★★</div>
+      <p class="rv-text">"Zero overspray on my interlock. Not a single drop on the grass. Perfect clean edges every time. Already referred four neighbours."</p>
+      <div class="rv-foot"><div class="rv-av">PL</div><div><div class="rv-name">Patricia L.</div><div class="rv-loc">Maple ON · Jul 2025</div></div></div>
+    </div>
+    <div class="rcard reveal">
+      <div class="rv-stars">★★★★★</div>
+      <p class="rv-text">"Honest quote, showed up on time, zero mess. The driveway looks incredible six months later. I won't call anyone else."</p>
+      <div class="rv-foot"><div class="rv-av">TC</div><div><div class="rv-name">Tony C.</div><div class="rv-loc">Richmond Hill · Nov 2025</div></div></div>
+    </div>
+    <div class="rcard reveal">
+      <div class="rv-stars">★★★★★</div>
+      <p class="rv-text">"Pro Seal Co fills the cracks first — that's the difference. My driveway has looked pristine for months. Night and day."</p>
+      <div class="rv-foot"><div class="rv-av">DJ</div><div><div class="rv-name">David J.</div><div class="rv-loc">Richmond Hill · Oct 2025</div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="ft">
+    <div>
+      <div class="f-badge"><svg viewBox="0 0 100 100"><use href="#badge-icon"/></svg></div>
+      <div class="f-nm">Pro Seal Co</div>
+      <div class="f-sub">Richmond Hill, Ontario, Canada</div>
+      <p class="f-desc">Premium driveway sealcoating serving Richmond Hill and surrounding neighbourhoods. Done right, every time.</p>
+    </div>
+    <div class="f-col"><h4>Services</h4><a href="#pricing">Driveway Sealcoating</a><a href="#pricing">Free Audit</a><a href="#process">Our Process</a></div>
+    <div class="f-col"><h4>Contact</h4><a href="tel:+16479972402">📞 +1 (647) 997-2402</a><a href="sms:+16479972402">💬 Text Us</a><p>Mon–Sat · 8am–7pm</p><p>Richmond Hill, ON</p></div>
+  </div>
+  <div class="fb"><p>© 2025 Pro Seal Co — Richmond Hill, ON</p><p>Premium Coating Done Well</p></div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),i*80);io.unobserve(e.target);}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
